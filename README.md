@@ -295,6 +295,8 @@ This project demonstrates practical implementation of:
 <img width="1226" height="912" alt="image" src="https://github.com/user-attachments/assets/4cbe7a63-e256-4882-99eb-b4325011021d" />
 <img width="1369" height="895" alt="image" src="https://github.com/user-attachments/assets/dbf77b16-8cf6-45ba-9e74-b1edae35bd13" />
 <img width="1240" height="909" alt="image" src="https://github.com/user-attachments/assets/b8d02afa-d703-42fe-ab81-57ac27462ca6" />
+<img width="1816" height="850" alt="image" src="https://github.com/user-attachments/assets/460afd6b-5205-4b84-9209-5593bf7a61b5" />
+<img width="1919" height="897" alt="image" src="https://github.com/user-attachments/assets/2563d7d9-d4b8-4703-a005-8cff6cef2435" />
 
 
 
